@@ -1,0 +1,48 @@
+# Vivado
+*.log
+*.jou
+*.str
+*.wdb
+*.hw
+*.bit
+*.bin
+*.tcl
+vivado*.log
+.vivado/
+*.srcs/
+*.ip_user_files/
+*.runs/
+*.cache/
+*.dcp/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Data (không đưa dữ liệu lớn lên git)
+data/*.csv
+data/*.zip
+data/*.mem
+data/*.hex
+
+# Results lớn
+results/*.vcd
+results/*.saif
+
+# Thumbnail
+*.png
+*.jpg
+*.jpeg
