@@ -32,6 +32,9 @@ Thumbs.db
 *.swp
 *.swo
 
+# OMC / Claude Code helper
+.omc/
+
 # Data (không đưa dữ liệu lớn lên git)
 data/*.csv
 data/*.zip
